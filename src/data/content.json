@@ -1,0 +1,91 @@
+{
+    "hero": {
+        "headline": "Engineering Rigor. AI Innovation. Business Strategy.",
+        "subheadline": "P.Eng, MMA, and Microsoft Certified Fabric Engineer bridging the gap between complex industrial systems and state-of-the-art AI agents.",
+        "cta": "Explore Solutions"
+    },
+    "about": {
+        "title": "The Intersection of Power and Intelligence",
+        "narrative": "With over a decade of experience, I bring a rare combination of professional engineering (P.Eng) and business strategy (MMA). From optimizing grid reliability for utility giants to architecting agentic AI workflows for enterprise clients, I specialize in transforming raw data into strategic assets. My approach blends the precision of an engineer with the agility of an AI developer, ensuring that every solution is not just innovative, but robust and scalable."
+    },
+    "experience": [
+        {
+            "role": "Senior BI Consultant, Analytics & Data Science",
+            "company": "Inferifi LLC (Microsoft Solutions Partner)",
+            "period": "2023 \u2013 Present",
+            "bullets": [
+                "Lead enterprise BI modernization initiatives, delivering Azure-based analytics platforms and Power BI solutions for EPC and utility clients.",
+                "Architected AI-powered agentic workflows using LLM APIs and Azure OpenAI, reducing proposal creation time by 60%.",
+                "Built predictive ML pipelines in Python (scikit-learn, statsmodels) for demand forecasting and operational optimization."
+            ]
+        },
+        {
+            "role": "P.Eng / Electrical Engineer",
+            "company": "Utility Sector (Liberty Utilities, K-Electric)",
+            "period": "10+ Years",
+            "bullets": [
+                "Specialized in transmission and distribution planning, grid modernization, and clean energy solutions.",
+                "Led cross-functional teams to deliver smart metering (AMI) programs and data-driven operational improvements.",
+                "Ensured regulatory compliance and optimized capital investments for critical infrastructure."
+            ]
+        }
+    ],
+    "skills": {
+        "AI_ML": [
+            "Agentic Frameworks",
+            "RAG",
+            "LLM Orchestration",
+            "Predictive Modeling",
+            "PyTorch",
+            "scikit-learn"
+        ],
+        "Data_Engineering": [
+            "Microsoft Fabric (DP-600)",
+            "Azure Synapse",
+            "Databricks",
+            "SQL",
+            "ETL/ELT Pipelines"
+        ],
+        "BI_Visualization": [
+            "Power BI",
+            "DAX",
+            "Advanced Analytics",
+            "Enterprise Reporting"
+        ],
+        "Domain_Expertise": [
+            "Utility Grid Analytics",
+            "T&D Planning",
+            "Business Strategy",
+            "Regulatory Compliance"
+        ]
+    },
+    "agency": {
+        "name": "Amps&Volts Labs",
+        "tagline": "Industrial-Grade AI for the Modern Enterprise",
+        "value_prop": "We don't just build bots; we build business engines. Amps&Volts Labs specializes in deploying AI agents that understand the nuances of engineering and enterprise operations.",
+        "offerings": [
+            {
+                "title": "Custom AI Agents",
+                "description": "Task-specific agents that automate complex workflows, from document processing to predictive maintenance."
+            },
+            {
+                "title": "RAG-Powered Knowledge Bases",
+                "description": "Transform your corporate documentation into a queryable, intelligent brain for your organization."
+            },
+            {
+                "title": "BI Modernization",
+                "description": "Migrating legacy reporting to Microsoft Fabric and AI-infused analytics for real-time decisioning."
+            }
+        ],
+        "solutions": [
+            "Automated Proposal Generation for EPCs",
+            "Predictive Grid Reliability Analytics",
+            "Enterprise-wide AI Governance Frameworks"
+        ]
+    },
+    "contact": {
+        "email": "saad.haris@hotmail.com",
+        "linkedin": "linkedin.com/in/saadharis",
+        "location": "Milton, ON"
+    }
+}

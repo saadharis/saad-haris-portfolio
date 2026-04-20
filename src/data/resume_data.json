@@ -1,0 +1,262 @@
+{
+  "name": "Saad Haris",
+  "title": "Senior BI Consultant, P.Eng, MMA",
+  "tagline": "Microsoft Certified Fabric Engineer (DP-600) | AI Agency Founder",
+  "contact": {
+    "email": "saad.haris@hotmail.com",
+    "phone": "289-988-9550",
+    "location": "Milton, ON",
+    "linkedin": "https://linkedin.com/in/saadharis"
+  },
+  "summary": [
+    "Professional Engineer (P.Eng., PEO & APEGA) with 14+ years of integrated experience spanning high-voltage transmission line design, utility-grade distribution planning, advanced grid analytics, and enterprise BI modernization. Dual-track expertise combines deep power systems engineering with cutting-edge AI/ML and data science.",
+    "Currently founder of Amps & Volts Analytics Inc., an AI Agency building production-grade RAG agents, LLM-powered automation tools, and AI-powered SaaS applications for engineering and enterprise clients.",
+    "Senior BI Consultant at Inferifi LLC, leading enterprise analytics modernization for Microsoft Solutions Partners — delivering Azure-based platforms, Power BI solutions, predictive ML models, and AI-powered agentic workflows that reduced proposal creation time by 60%.",
+    "Proven track record of delivering $100M+ capital programs, reducing distribution losses from 15% to 8.5%, cutting outages by 15%, and enabling data-driven decisions for 200+ stakeholders across utility, energy, and enterprise sectors."
+  ],
+  "experience": [
+    {
+      "company": "Amps & Volts Analytics Inc.",
+      "companyType": "AI Agency — Founder",
+      "role": "Founder & Lead AI Engineer",
+      "period": "Oct 2025 – Present",
+      "location": "Remote",
+      "bullets": [
+        "Built a production-grade RAG agent to answer safety-critical engineering standards queries (CSA, IEEE, IEC) with mandatory citation guardrails — architecture explicitly refuses to fabricate clause numbers or values.",
+        "Designed LLM-agnostic multi-model orchestration layer supporting OpenAI, Anthropic, and Azure OpenAI; implemented hybrid semantic + BM25 search with reranking over a vector store.",
+        "Built AI-powered SaaS application (Receipt Scanner & Expense Tracker) using Next.js, FastAPI, GCP, and pgvector — full-stack production deployment.",
+        "Built with FastAPI backend, Docker containerization, and a full evaluation suite of 50+ domain Q&A tests — production-quality engineering applied to AI agents from day one."
+      ],
+      "skills": ["RAG", "LLM Orchestration", "FastAPI", "Docker", "Next.js", "pgvector", "GCP", "OpenAI", "Anthropic", "Azure OpenAI", "BM25", "Semantic Search"]
+    },
+    {
+      "company": "Inferifi LLC",
+      "companyType": "Microsoft Solutions Partner",
+      "role": "Senior Consultant – Grid Intelligence & Advanced Analytics",
+      "period": "2022 – Present",
+      "location": "Remote (US)",
+      "bullets": [
+        "Applied power systems and T&D planning domain expertise to enterprise-scale data and analytics engagements for utility and energy clients — delivering grid performance intelligence platforms, predictive analytics models, and AI-enabled engineering tools.",
+        "Designed Power BI dashboards and semantic models for T&D performance monitoring — integrating Dynamics 365, Azure Data Lake, and SQL sources — reducing data processing time by 30%.",
+        "Built and deployed machine-learning models (Python, scikit-learn) for pattern recognition, predictive maintenance, and distribution resource optimization.",
+        "Architected ETL pipelines in Azure Data Factory and Synapse Analytics for T&D and asset data integration; established CI/CD lifecycle for enterprise Power BI workspaces using Azure DevOps.",
+        "Built a RAG-based agent (LlamaIndex, FastAPI, hybrid BM25 + semantic search) for retrieval of Ontario electrical codes and Hydro One T&D standards — directly applicable to distribution planning and transmission design workflows.",
+        "Supported standardized analytics reporting for 200+ stakeholders across Dynamics 365 CE/F&O; improved operational efficiency by 25% through Power Automate workflow automation."
+      ],
+      "skills": ["Power BI", "Azure Synapse", "Data Factory", "Databricks", "Python", "scikit-learn", "RAG", "LlamaIndex", "FastAPI", "Azure DevOps", "Dynamics 365", "Power Automate"]
+    },
+    {
+      "company": "Liberty Utilities",
+      "companyType": "Utility Operations",
+      "role": "Manager, Grid Analytics & Customer Systems",
+      "period": "2022 – 2023",
+      "location": "Oakville, ON",
+      "bullets": [
+        "Led analytics and digital transformation programs supporting AMI/Smart Grid and T&D reliability initiatives across Liberty's US Northeast, Central, and Western electric utilities.",
+        "Spearheaded publication of the first cross-state common T&D reliability indices (SAIFI, SAIDI, incident and hazard scorecards) during OMS implementation — establishing the benchmark reliability intelligence framework.",
+        "Designed AMI data-driven interventions targeting a 15% reduction in momentary connection outages — converting smart-metering datasets into actionable distribution performance improvements.",
+        "Optimized workforce capacity forecasting models to sustain an 80% call center service level; presented findings and recommendations to the VP, Customer Care.",
+        "Contributed to Meter-to-Cash process design and engineering use cases spanning outage reliability, distribution asset performance, and T&D system planning."
+      ],
+      "skills": ["AMI/Smart Grid", "SAIFI/SAIDI", "Power BI", "Predictive Modeling", "OMS", "Workforce Forecasting", "Stakeholder Management"]
+    },
+    {
+      "company": "Tetra Tech Canada Inc.",
+      "companyType": "Engineering Consulting",
+      "role": "Technical Specialist III – Transmission Lines",
+      "period": "2020 – 2022",
+      "location": "Mississauga, ON",
+      "bullets": [
+        "Delivered multi-voltage HV transmission line consulting services across Canada, the US, Papua New Guinea, and Australia — spanning conceptual design through IFC/EPC package delivery for overhead and underground systems.",
+        "Hydro One | Waasigan 230kV Transmission Line – Thunder Bay, ON: Performed preliminary design of 190km 230kV Double-Circuit and 172km 230kV Single-Circuit overhead transmission lines using steel lattice tower structures; executed optimum structure spotting and contributed to ECI-level IPCR package production. Developed tower stick models for spotting using wind and weight span methods; calculated structure loading and clearances per Canadian and utility standards. Conducted parametric route profiling and ROW calculations; curated geospatial transmission centerline mapping using ArcGIS Desktop.",
+        "New York Power Authority | 230kV Underground Transmission – Feasibility Study: Performed transmission line routing analysis for 7 alternative corridor options using ArcGIS; developed conceptual-level underground duct bank design drawings. Performed cable ampacity calculations using CYMCAP; prepared detailed cost estimates and risk assessment reports; participated in client routing and siting workshops.",
+        "Coffey Services / Cardno | 132kV Transmission Line – Port Moresby, Papua New Guinea: Prepared preliminary design of a 34km 132kV single-circuit overhead transmission line using steel lattice structures to Australian standards; generated BOM, phasing diagrams, and plan & profile drawings for EPC submission. Established design basis criteria and structure loading in accordance with Australian transmission codes.",
+        "TransAlta / AltaLink | Wind Rise Wind Farm 138kV Transmission Line – Fort MacLeod, AB: Produced complete IFC construction package for 23km single-circuit line — BOM, stringing charts, staking tables, phasing diagrams, and plan & profile sheets. Modeled wood and steel pole structures in PLS-POLE; imported into PLS-CADD for line spotting; calculated phase-to-phase and centerline-to-ground clearances and structure transversal/longitudinal loads using the M4 method. Performed QC review of post-construction documents against approved ITP matrix; identified deficiencies prior to energization; supported pole move and phase clearance field requests. Prepared framing drawings for wood pole and A-frame structures for angle, tangent, and dead-end structure configurations.",
+        "Walden Renewables | 69kV Transmission Line – Permitting Design: Conducted route alignment optimization for a 3.2km hybrid overhead-underground line; developed 69kV cable trench layout, underground utility crossing drawings, and overhead pole framing drawings for tangent, angle/dead-end, tap-off, and riser structures. Prepared physical arrangement and layout drawings for substation equipment, grounding, lighting, and conduit; supported client permitting with engineering sketches.",
+        "Avoka Engineering | 200MW Solar 34.5kV Transmission Interconnection – Niagara County, NY: Optimized route alignment; developed H-frame transmission interconnection structure drawings, tie-in elevation and plan drawings; supported permitting documentation.",
+        "IEA | 28MW Solar PV 34.5kV AC Collection System – Cochise County, AZ: Designed MV cable route connecting 8 inverter transformer skids; produced MV cable layout, one-line diagram, 34.5kV cable trench, and boring layouts."
+      ],
+      "skills": ["PLS-CADD", "PLS-POLE", "CYMCAP", "ArcGIS", "AutoCAD", "IFC/EPC Packages", "Structure Spotting", "Sag-Tension Analysis", "Route Optimization"]
+    },
+    {
+      "company": "K-Electric Ltd.",
+      "companyType": "Utility & Energy (5 GW+ service territory)",
+      "role": "Manager, Transmission & Distribution Planning",
+      "period": "2018 – 2020",
+      "location": "Karachi, Pakistan",
+      "bullets": [
+        "Led T&D system planning, demand forecasting, capital project approvals, and network performance analytics for one of South Asia's largest vertically integrated electric utilities.",
+        "Authored the Transmission & Distribution System Master Plan based on updated long-term load forecasts — incorporating expansion, reinforcement, and modification strategies.",
+        "Directed CYME network system studies of under-performing 11kV feeders; loss-reduction program cut average distribution losses from 15% to 8.5% — a step-change in network efficiency.",
+        "Authored and secured executive approval for the 'Addition of Four 40MVA 132/11kV Power Transformers' — a $100M+ capital proposal grounded in load forecasts and growth analysis.",
+        "Initiated load-balancing plans across overloaded 31.5/40MVA power transformers via cable shifting, bus-coupler operations, and switching optimization — minimizing asset-failure risk.",
+        "Led the 11kV feeder extension and rehabilitation program using dual-radial configuration to accommodate new load and reinforce under-rated distribution infrastructure.",
+        "Directed the Energy Planning and Performance Analysis team — owning network monitoring, KPI reporting, and workflow standardization for T&D asset oversight."
+      ],
+      "skills": ["CYME", "T&D Master Planning", "Demand Forecasting", "Loss Reduction", "Capital Planning", "Load Balancing", "Team Leadership", "Regulatory Compliance"]
+    },
+    {
+      "company": "Saudi Electricity Company",
+      "companyType": "Utility & Energy",
+      "role": "Distribution & Transmission Design Engineer",
+      "period": "2014 – 2018",
+      "location": "Saudi Arabia",
+      "bullets": [
+        "Delivered distribution and transmission line design services across residential, commercial, and industrial projects from 0.4kV to 33kV; contributed to major capital grid infrastructure upgrades.",
+        "Managed design and construction of a 31km 33kV overhead transmission network for energizing the new Al-Jouf 33kV Grid Station via T-off circuit configuration.",
+        "Designed and led infrastructure upgrades valued at $65M+ — including conversion of OH network (ACSR Merlin) to UG AL XLPE (3×500mm²) cable coordinated with city municipality.",
+        "Prepared electrical designs and cost estimates for capital projects exceeding $100M cumulatively using utility engineering standards for new connections (0.4–33kV).",
+        "Improved network reliability by systematically streamlining SAIFI and SAIDI — identifying chronic fault locations and proposing structural remedies."
+      ],
+      "skills": ["PLS-CADD", "MicroStation", "SAP PM", "Distribution Design", "Transmission Design", "SAIFI/SAIDI", "Capital Planning"]
+    },
+    {
+      "company": "K-Electric Ltd.",
+      "companyType": "Utility & Energy",
+      "role": "Assistant Manager – Planning & Construction (Distribution)",
+      "period": "2010 – 2014",
+      "location": "Karachi, Pakistan",
+      "bullets": [
+        "Delivered distribution planning, design, and project management services for new service requests and greenfield network expansion.",
+        "Prepared the distribution network for a new housing plan requiring 110MW of load; proposed 4×40MVA power transformers and designed new 11kV substations.",
+        "Owned new service request energy-sale decisions, load negotiations, and load approvals; project-managed new service projects from initial design through construction and energization.",
+        "Coordinated design, development, and deployment of .NET/SAP-based platforms to streamline new-connection business processes and asset load management.",
+        "Coordinated annual departmental safety audits with HSEQ; led safety meetings and mitigated identified issues; contributed to NFPA 70E-aligned electrical-safety augmentation."
+      ],
+      "skills": ["Distribution Planning", "Project Management", "SAP PM", ".NET", "Safety Compliance", "NFPA 70E", "Greenfield Design"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master of Management Analytics (MMA)",
+      "school": "Smith School of Business, Queen's University",
+      "location": "Ontario, Canada",
+      "year": "Completed"
+    },
+    {
+      "degree": "Master of Engineering, Electrical",
+      "school": "NED University of Engineering & Technology",
+      "location": "Karachi, Pakistan",
+      "year": "Completed"
+    },
+    {
+      "degree": "Bachelor of Engineering, Electrical",
+      "school": "NED University of Engineering & Technology",
+      "location": "Karachi, Pakistan",
+      "year": "Completed"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Microsoft Certified: Fabric Analytics Engineer Associate",
+      "issuer": "Microsoft",
+      "year": "2024",
+      "credential": "DP-600"
+    },
+    {
+      "name": "Microsoft Certified: Power BI Data Analyst Associate",
+      "issuer": "Microsoft",
+      "year": "Certified",
+      "credential": "PL-300"
+    },
+    {
+      "name": "Microsoft Certified: Azure Fundamentals",
+      "issuer": "Microsoft",
+      "year": "Certified",
+      "credential": "AZ-900"
+    },
+    {
+      "name": "Professional Engineer (P.Eng.)",
+      "issuer": "Professional Engineers Ontario (PEO)",
+      "year": "Licensed",
+      "credential": ""
+    },
+    {
+      "name": "Professional Engineer (P.Eng.)",
+      "issuer": "APEGA, Alberta",
+      "year": "Licensed",
+      "credential": ""
+    }
+  ],
+  "skills": {
+    "AI & Machine Learning": [
+      "Agentic Frameworks", "RAG (Retrieval-Augmented Generation)", "LLM Orchestration",
+      "Predictive Modeling", "Time-Series Forecasting", "Anomaly Detection",
+      "scikit-learn", "statsmodels", "TensorFlow", "PyTorch", "LangChain",
+      "OpenAI API", "Anthropic API", "Azure OpenAI", "Hybrid BM25 + Semantic Search"
+    ],
+    "Data Engineering & Cloud": [
+      "Microsoft Fabric", "Azure Synapse Analytics", "Azure Data Factory",
+      "Databricks", "Azure Data Lake", "ETL/ELT Pipelines", "Data Modeling",
+      "Star Schema", "Data Governance", "MLOps", "CI/CD (Azure DevOps)",
+      "PostgreSQL", "pgvector", "GCP"
+    ],
+    "BI & Visualization": [
+      "Power BI (Advanced)", "DAX", "Power Query (M)", "SSAS (Tabular)",
+      "SSIS", "Enterprise Reporting", "Interactive Dashboards",
+      "Self-Serve Analytics", "Data Storytelling", "Row-Level Security (RLS)"
+    ],
+    "Programming & Databases": [
+      "Python", "SQL (T-SQL, PL/SQL)", "R", "PowerShell",
+      "PostgreSQL", "SQL Server", "Azure SQL", "MongoDB",
+      "FastAPI", "Next.js", "Docker"
+    ],
+    "Power Systems & T&D Engineering": [
+      "PLS-CADD", "PLS-POLE", "CYME", "CYMCAP", "ArcGIS",
+      "AutoCAD", "MicroStation", "Transmission Line Design (34.5-230kV)",
+      "Structure Spotting", "Sag-Tension Analysis", "Route Optimization",
+      "IFC/EPC Package Delivery", "SAIFI/SAIDI", "AMI/Smart Metering",
+      "NESC", "ANSI", "IEEE", "ASCE", "CSA Standards"
+    ],
+    "Leadership & Tools": [
+      "Team Leadership", "Stakeholder Communication", "Agile/Scrum",
+      "Git Version Control", "Azure DevOps", "MS Project",
+      "Dynamics 365 (CE/F&O)", "SAP PM", "Oracle CRM",
+      "Power Automate", "PowerApps", "Jira"
+    ]
+  },
+  "projects": [
+    {
+      "name": "RAG-Based Engineering Standards Agent",
+      "client": "Amps & Volts Analytics Inc. (AI Agency)",
+      "period": "2025 – Present",
+      "description": "Built a production-grade RAG agent to answer safety-critical engineering standards queries (CSA, IEEE, IEC) with mandatory citation guardrails. LLM-agnostic multi-model orchestration supporting OpenAI, Anthropic, and Azure OpenAI. Hybrid semantic + BM25 search with reranking. FastAPI backend, Docker containerization, 50+ domain Q&A evaluation tests.",
+      "skills": ["RAG", "LlamaIndex", "FastAPI", "Docker", "OpenAI", "Anthropic", "Azure OpenAI", "BM25", "Semantic Search", "pgvector"]
+    },
+    {
+      "name": "AI-Powered Proposal Generation System",
+      "client": "Inferifi LLC",
+      "period": "2024",
+      "description": "Architected and deployed an AI-powered agentic workflow using Azure OpenAI and LLM APIs that automated proposal generation, reducing creation time by 60% while maintaining compliance standards.",
+      "skills": ["Azure OpenAI", "LLM APIs", "Agentic Workflows", "Python", "RAG"]
+    },
+    {
+      "name": "Enterprise BI Modernization Platform",
+      "client": "Microsoft Solutions Partner (EPC Client)",
+      "period": "2023 – Present",
+      "description": "Led the modernization of legacy BI systems to Microsoft Fabric and Power BI, delivering real-time analytics dashboards and self-service reporting capabilities for enterprise clients. Migrated 50+ legacy Jet reports to modern data lake architecture.",
+      "skills": ["Microsoft Fabric", "Power BI", "Azure Synapse", "DAX", "Power Query", "Azure DevOps"]
+    },
+    {
+      "name": "Predictive Grid Reliability Analytics",
+      "client": "Liberty Utilities",
+      "period": "2021 – 2023",
+      "description": "Built predictive maintenance models using time-series analysis and machine learning to forecast grid failures and optimize maintenance schedules, reducing unplanned outages by 15%. Spearheaded first cross-state SAIFI/SAIDI reliability indices.",
+      "skills": ["Python", "scikit-learn", "Time-Series Analysis", "Power BI", "SCADA", "AMI"]
+    },
+    {
+      "name": "CYME Distribution Loss Reduction Program",
+      "client": "K-Electric Ltd.",
+      "period": "2018 – 2020",
+      "description": "Directed CYME network system studies of under-performing 11kV feeders; loss-reduction program cut average distribution losses from 15% to 8.5% — a step-change in network efficiency driven by modelling-led reinforcement recommendations.",
+      "skills": ["CYME", "Load Flow Studies", "Loss Reduction", "Distribution Planning", "Network Optimization"]
+    },
+    {
+      "name": "Hydro One Waasigan 230kV Transmission Line",
+      "client": "Hydro One / Tetra Tech",
+      "period": "2020 – 2022",
+      "description": "Performed preliminary design of 190km 230kV Double-Circuit and 172km 230kV Single-Circuit overhead transmission lines with steel lattice towers; executed optimum structure spotting and contributed to ECI-level IPCR package production.",
+      "skills": ["PLS-CADD", "PLS-POLE", "Structure Spotting", "Sag-Tension", "ArcGIS", "IFC Packages"]
+    }
+  ]
+}
